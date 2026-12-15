@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: sekt-enjoy-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: FRONTEND_ORIGIN
+        value: "*"
